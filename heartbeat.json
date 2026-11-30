@@ -1,6 +1,6 @@
 {
  "beacon": "mission-control-capture-path",
- "laptop_ts": "2026-11-30T22:32:06Z",
- "last_runlog_ts": "2026-11-30T22:32:05.987Z",
+ "laptop_ts": "2026-11-30T23:02:12Z",
+ "last_runlog_ts": "2026-11-30T23:02:12.330Z",
  "note": "data-free liveness beacon: two timestamps only, no program content"
 }
